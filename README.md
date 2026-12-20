@@ -418,4 +418,4 @@ See [CHANGELOG.md](CHANGELOG.md) for release notes.
 
 ## License
 
-ISC
+[MIT](LICENSE)
